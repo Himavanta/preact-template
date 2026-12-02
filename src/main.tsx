@@ -1,6 +1,13 @@
 import { render } from 'preact'
 
-import './index.css'
-import { App } from './app.tsx'
+import { AppRoutes } from '@/router/AppRoutes'
 
-render(<App />, document.getElementById('app')!)
+import './styles/main.css'
+
+const root = document.getElementById('app')
+
+if (!root) {
+  throw new Error('未找到挂载节点 #app，检查 index.html')
+}
+
+render(<AppRoutes />, root)

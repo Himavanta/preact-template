@@ -197,6 +197,9 @@ importers:
 
   .:
     dependencies:
+      '@tabler/icons-preact':
+        specifier: ^3.54.0
+        version: 3.54.0(preact@11.2.0)
       ky:
         specifier: ^2.2.0
         version: 2.2.0
@@ -213,9 +216,6 @@ importers:
       '@preact/preset-vite':
         specifier: ^2.10.6
         version: 2.10.6(@babel/core@7.29.16)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.11)(sass@1.108.2)(typescript@7.0.2))(preact@11.2.0)
-      '@tabler/icons-preact':
-        specifier: ^3.54.0
-        version: 3.54.0(preact@11.2.0)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.11
